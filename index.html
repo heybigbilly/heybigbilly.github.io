@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hey Big Billy Agent</title>
+<meta name="description" content="Hey Big Billy Agent: a private tool that turns the Hey Big Billy gaming channel's own stream recordings into short clips for its own accounts.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="brand" href="./"><img src="icon.png" alt="">Hey Big Billy</a>
+  <h1>Hey Big Billy Agent</h1>
+  <nav aria-label="Pages"><a href="./" aria-current="page">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+</header>
+<main>
+  <p class="lead">A private content tool for the Hey Big Billy gaming channel. It turns Billy's own stream recordings into short vertical clips and publishes them to Billy's own accounts, only after Billy approves each clip.</p>
+  <ul class="flow">
+    <li><b>Record</b>Billy streams and records gameplay with OBS.</li>
+    <li><b>Find moments</b>The agent picks the best moments of a recording.</li>
+    <li><b>Edit</b>It cuts 9:16 clips with captions and Hey Big Billy branding.</li>
+    <li><b>Publish</b>After Billy approves, clips go to his own YouTube, Instagram and TikTok accounts.</li>
+  </ul>
+  <h2>Who it is for</h2>
+  <p>Hey Big Billy Agent runs on the channel owner's own computer. It is not offered to other users or creators, and there is no public sign-up.</p>
+  <h2>Platform connections</h2>
+  <ul>
+    <li><b>YouTube</b>: uploads Shorts to the owner's channel through the YouTube Data API (YouTube API Services) and reads their statistics.</li>
+    <li><b>Instagram</b>: publishes Reels to the owner's professional account through the Instagram Graph API.</li>
+    <li><b>TikTok</b>: uses Login Kit and the Content Posting API to send videos to the owner's TikTok inbox as drafts.</li>
+    <li><b>Twitch and Kick</b>: reads the owner's own channel information; on Twitch it can create clips and stream markers on the owner's channel.</li>
+  </ul>
+  <p>All connections use each platform's official API with the permissions the owner grants. See the <a href="privacy.html">Privacy Policy</a> and the <a href="terms.html">Terms of Service</a>.</p>
+</main>
+<footer>Hey Big Billy · I play. The agent does the rest. · Contact: <span class="contact">heybigbilly@gmail.com</span></footer>
+</div>
+</body>
+</html>
